@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+
+footer {
+    background-color:#043D2C;
+    border: 2px solid;
+    height: 79px;
+    border-radius: 0px 0px 15px 15px;
+    margin-top: 20px;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.email {
+    font-family: 'Inter', sans-serif;
+    font-size: 18.2px;
+    color: #CAD8D4;
+    font-weight: 300;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.email span {
+    margin-left: 10px;
+}
+
+.numero {
+    margin-left: 51px;
+    font-family: 'Inter', sans-serif;
+    font-size: 18.2px;
+    color: #CAD8D4;
+    font-weight: 300;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.numero span {
+    margin-left: 10px;
+
+}

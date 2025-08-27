@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+.titulo-section h2 {
+    font-family: 'Inter', sans-serif;
+    font-weight: bold;
+    font-size: 32px;
+    text-align: center;
+    color: #333333;
+    margin-bottom: 17px;
+    margin-top: 38px;
+}
+
+
+.box-servicos {
+    display: flex;
+    /* justify-content: center; */
+    /* align-items: center; */
+    gap: 24px;
+}
+
+.box1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    width: 248px;
+    height: 231px;
+    margin-left: 56px;
+    font-family: 'inter', sans-serif;
+}
+
+.box1 h3 {
+    font-size: 20.2px;
+    color: #184639;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+.box1 span {
+    font-size: 17.7px;
+    color: #666666;
+    text-align: center;
+    margin-top: 12px;
+}
+.box2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    width: 248px;
+    height: 231px;
+    /* margin-left: 56px; */
+    font-family: 'inter', sans-serif;
+}
+
+.box2 h3 {
+    font-size: 20.2px;
+    color: #184639;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+.box2 span {
+    font-size: 17.7px;
+    color: #666666;
+    text-align: center;
+    margin-top: 12px;
+}
+.box3 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    width: 248px;
+    height: 231px;
+    margin-right: 54px;
+    font-family: 'inter', sans-serif;
+}
+
+.box3 h3 {
+    font-size: 20.2px;
+    color: #184639;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+.box3 span {
+    font-size: 17.7px;
+    color: #666666;
+    text-align: center;
+    margin-top: 12px;
+}
+
+.box1:hover {
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+}
+
+.box2:hover {
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+}
+
+.box3:hover {
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+}
